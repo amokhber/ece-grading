@@ -1,0 +1,106 @@
+{
+  "title": "CE - TP6",
+  "sections": [
+    {
+      "title": "Forme et présentation",
+      "items": [
+        {
+          "code": "F1",
+          "label": "Format PDF — Nom de fichier",
+          "points": -1
+        },
+        {
+          "code": "F2",
+          "label": "Devoir rendu à temps",
+          "points": -1
+        },
+        {
+          "code": "F3",
+          "label": "Forme et qualité des explications",
+          "points": 1.5
+        }
+      ]
+    },
+    {
+      "title": "I. Acquisition et création du dataset",
+      "items": [
+        {
+          "code": "T1",
+          "label": "Justification de la fréquence d’échantillonnage et de la durée de l’enregistrement",
+          "points": 0.5
+        },
+        {
+          "code": "T2",
+          "label": "Explication du fonctionnement d’une communication série Binaire de type UART, et de pourquoi il est nécessaire d’avoir une synchronisation",
+          "points": 1
+        },
+        {
+          "code": "E2",
+          "label": "Validation du fonctionnement du code",
+          "points": 0.25
+        },
+        {
+          "code": "E1",
+          "label": "Justification des techniques d’augmentation des données si elles sont utilisées, et génération du dataset",
+          "points": 0.25
+        }
+      ]
+    },
+    {
+      "title": "II. Prétraitement et représentation des données",
+      "items": [
+        {
+          "code": "T3",
+          "label": "Explication de l’intérêt du pré-traitement proposé et pourquoi l’extraction de features en amont de l’entrainement du modèle est primordiale",
+          "points": 1
+        },
+        {
+          "code": "E3",
+          "label": "Trace correcte des deux fenêtres.",
+          "points": 0.5
+        },
+        {
+          "code": "T4",
+          "label": "Présentation des différentes techniques de normalisation (global, par échantillon …) et justification de la méthode retenue",
+          "points": 0.25
+        },
+        {
+          "code": "T5",
+          "label": "Retour critique sur les choix initiaux",
+          "points": 0.5
+        }
+      ]
+    },
+    {
+      "title": "III. Entraînement, évaluation et déploiement",
+      "items": [
+        {
+          "code": "T6",
+          "label": "Explication de l’intérêt de l’usage des données de validation",
+          "points": 0.5
+        },
+        {
+          "code": "E4",
+          "label": "Présentation claire et justifiée de chaque résultat",
+          "points": 1
+        },
+        {
+          "code": "E5",
+          "label": "Justification de la définition du seuil en fonction du cas d’application (général) et du cas précis du TP",
+          "points": 0.25
+        },
+        {
+          "code": "E6",
+          "label": "Explication générale du fonctionnement du code. Preuve de l’équivalence entre le pré-traitement Python et Arduino. Retour critique sur la mesure de la latence en fonction des paramètres choisis et du cas d’usage",
+          "points": 1.5
+        },
+        {
+          "code": "T7",
+          "label": " Mise en avant clair des datapath avec l’utilisation de DMA, et de l’intérêt d’un tel système dans le cas de la détection « temps réel ». Architecture soft/hardware cohérent",
+          "points": 1
+        }
+      ]
+    }
+  ],
+  "subtitle": "IA Embarquée"
+}
